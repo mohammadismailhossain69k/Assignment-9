@@ -1,0 +1,110 @@
+[
+  {
+    "toyId": 1,
+    "toyName": "Lego Classic Bricks",
+    "sellerName": "Toys R Us Local",
+    "sellerEmail": "contact@toysruslocal.com",
+    "price": 49.99,
+    "rating": 4.7,
+    "availableQuantity": 75,
+    "description": "A timeless set of colorful Lego bricks that encourages creativity and problem-solving.",
+    "pictureURL": "https://i.ibb.co.com/B5g6SV9J/photo-1759663175896-5ab5c4e0115a-w-600-auto-format-fit-crop-q-60-ixlib-rb-4-1.jpg",
+    "subCategory": "Building Blocks"
+  },
+  {
+    "toyId": 2,
+    "toyName": "Mega Block Castle Set",
+    "sellerName": "Kids World",
+    "sellerEmail": "kidsworld@seller.com",
+    "price": 35.50,
+    "rating": 4.5,
+    "availableQuantity": 60,
+    "description": "Build your own medieval castle with this colorful block set.",
+    "pictureURL": "https://i.ibb.co.com/Tqmmjc8n/photo-1752322071058-1272b490405f-w-600-auto-format-fit-crop-q-60-ixlib-rb-4-1.jpg",
+    "subCategory": "Building Blocks"
+  },
+  {
+    "toyId": 3,
+    "toyName": "Remote Control Racing Car",
+    "sellerName": "Speedy Toys",
+    "sellerEmail": "support@speedytoys.com",
+    "price": 59.99,
+    "rating": 4.8,
+    "availableQuantity": 40,
+    "description": "High-speed RC car with durable wheels and long-range controller.",
+    "pictureURL": "https://i.ibb.co.com/Zkbxs9t/photo-1758964087156-0eac97044f84-w-600-auto-format-fit-crop-q-60-ixlib-rb-4-1.jpg",
+    "subCategory": "Remote Control"
+  },
+  {
+    "toyId": 4,
+    "toyName": "RC Police Car",
+    "sellerName": "ToyMax",
+    "sellerEmail": "contact@toymax.com",
+    "price": 42.00,
+    "rating": 4.4,
+    "availableQuantity": 90,
+    "description": "Remote control police car with siren sound and LED lights.",
+    "pictureURL": "https://i.ibb.co.com/pjrk5T3y/photo-1758177150197-e17e12daa42e-w-600-auto-format-fit-crop-q-60-ixlib-rb-4-1.jpg",
+    "subCategory": "Remote Control"
+  },
+  {
+    "toyId": 5,
+    "toyName": "Cute Bunny Plush",
+    "sellerName": "Softy Store",
+    "sellerEmail": "softystore@seller.com",
+    "price": 19.99,
+    "rating": 4.9,
+    "availableQuantity": 120,
+    "description": "Super soft bunny plush toy perfect for kids of all ages.",
+    "pictureURL": "https://i.ibb.co.com/4nvx7Wsq/qube.avif",
+    "subCategory": "Soft Toys"
+  },
+  {
+    "toyId": 6,
+    "toyName": "Teddy Bear Classic",
+    "sellerName": "Cuddle House",
+    "sellerEmail": "info@cuddlehouse.com",
+    "price": 25.00,
+    "rating": 4.6,
+    "availableQuantity": 55,
+    "description": "Classic brown teddy bear with a cute bow tie.",
+    "pictureURL": "https://i.ibb.co.com/7JjDgDFN/premium-photo-1723220451359-525a9d405682-w-600-auto-format-fit-crop-q-60-ixlib-rb-4-1.jpg",
+    "subCategory": "Soft Toys"
+  },
+  {
+    "toyId": 7,
+    "toyName": "Robot Action Figure",
+    "sellerName": "Action Planet",
+    "sellerEmail": "support@actionplanet.com",
+    "price": 29.99,
+    "rating": 4.3,
+    "availableQuantity": 85,
+    "description": "A futuristic robot figure with poseable joints and LED eyes.",
+    "pictureURL": "https://i.ibb.co.com/5WxyYrMc/remote-control-car-7291160-1280.jpg",
+    "subCategory": "Action Figures"
+  },
+  {
+    "toyId": 8,
+    "toyName": "Superhero Mini Figure",
+    "sellerName": "Hero Land",
+    "sellerEmail": "heroland@seller.com",
+    "price": 14.50,
+    "rating": 4.2,
+    "availableQuantity": 150,
+    "description": "Unleash the hero within with this Superhero Mini Figure!",
+    "pictureURL":"https://i.ibb.co.com/4n1fMZJh/lego-1023256-1280.jpg",
+    "subCategory": "Action Figures"
+  },
+  {
+    "toyId": 9,
+    "toyName": "Wooden Train Set",
+    "sellerName": "WoodCraft Toys",
+    "sellerEmail": "contact@woodcraft.com",
+    "price": 39.00,
+    "rating": 4.7,
+    "availableQuantity": 95,
+    "description": "Eco-friendly wooden train set with tracks and engines.",
+    "pictureURL": "https://i.ibb.co.com/pj4vDdg4/photo-1648866330801-8014e66f71e0-w-600-auto-format-fit-crop-q-60-ixlib-rb-4-1.jpg",
+    "subCategory": "Educational Toys"
+  }
+]
